@@ -1,104 +1,104 @@
 {
-  "week": "2026-11-19",
-  "updatedAt": "2026-11-20",
-  "weeklyTalk": "今週は**HOUSEの追加曲とSkeptaのチャート初登場曲**から。ESSEL & SHERA「Say What?」は11/13配信。「Can't Take It」「Your Love」も新規採用し、歌の入るハウスを探す入口を増やしました。後者2曲は紹介資料よりApple Musicの配信日が早いため、今週発売とは扱っていません。\n\nHIP HOP／R&Bでは「Raindance」が首位、「Shotta's.」が2位へ。「Victory Lap」は19位から7位に上がりました。Skeptaの「Currency」と、Central Cee・Jorja Smith参加の「Broken Hearts」も追加。R&B枠では「Sure Thing」「Save Your Tears」の上昇と「Valerie」の再採用をチェックできます。\n\nDANCEではGrace「Not Over Yet」が4位へ。「Fancy Footwork」も16位から12位に上がり、Chris Lorenzo & Chromeo版を継続しています。新曲だけでなく、今週の動きがある継続曲も拾う選曲です。\n\nPOPは「Babydoll」が首位を維持。「Stop The Wedding!」が2位、「My Body Isn't Ready」が5位へ。**「take me home (4 christmas)」**を追加し、これからの季節に向けた候補も入れました。\n\nDancehallではAidonia「Like How Yuh Feel」が首位に。「Fi the Streets」が4位、「Time Capsule」が7位へ進み、トップ10入りしたShenseea「Vulnerability」も採用しました。\n\n11月19日週版・11月20日更新。参照チャートは11/13〜11/19付。掲載順はDJ SELECT独自の選曲順です。NEWは各枠での新規採用・再採用を表し、新発売とは限りません。全採用曲の曲名・アーティスト・配信版・リンクをApple Music日本ストアで照合しています。",
+  "week": "2026-11-26",
+  "updatedAt": "2026-11-27",
+  "weeklyTalk": "**ディスコから始める11月最後の木曜版。** 1曲目はJude & FrankとLeyla Diamondiの「Superdisco」。同じ11月20日配信の「Feel The Power」、Crystal Watersが参加した「Ready for It」のRadio Editを続けました。その先に置いた「Fancy Footwork」はUK Danceで12位から9位へ。新作からChromeoのファンクへ渡す並びです。\n\nHIP HOPはSeason 25「Shotta's.」がUK Hip Hop／R&B首位に。「IMPULSIVE」も20位から7位に戻ってきました。現行曲のあとで年代を変えるなら、13位に上がったThe Game「Hate It Or Love It」。逆に歌をじっくり聴かせる時間には、5位の「Purple Rain」を選びました。\n\nPOPで目を引くのは、UK総合32位から9位へ上がった「Flower In A Hurricane」。季節曲ではWham!「Last Christmas」が12位へ。Olivia Rodrigoの「take me home (4 christmas)」と並べて、今年の曲からおなじみのサビに戻る流れも試せます。\n\nジャマイカではAidoniaが首位を守り、「No Days Off」と「Fi the Streets」が2位、3位へ。Masickaをかけるなら「Honor Roll」に加えて、今週採用の単独曲「Shakazulu」も候補です。\n\n11月26日週版・11月27日更新。チャートの対象期間は11/20〜11/26。掲載順はDJ SELECTの推薦順、NEWは各枠への新規採用・再採用です。",
   "genres": {
     "dance": [
       {
         "rank": 1,
-        "title": "Not Over Yet",
-        "artist": "Grace",
-        "comment": "UK Danceで6位→4位。90年代のクラブ曲を今週も。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/not-over-yet/1356570228?i=1356570238&l=en-US",
-        "jacketFrom": "#e9d42e",
-        "jacketTo": "#2e2a0a"
-      },
-      {
-        "rank": 2,
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "comment": "UK Dance首位を維持。今週の継続軸に。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/movin-to-the-sun/6769069923?i=6769070199&l=en-US",
-        "jacketFrom": "#481f0c",
-        "jacketTo": "#ca9973"
-      },
-      {
-        "rank": 3,
-        "title": "Free Your Mind",
-        "artist": "Prospa, Cloonee & Sybil",
-        "comment": "UK Dance2位。Prospa周辺を並べる候補。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/free-your-mind/1884097801?i=1884097804&l=en-US",
-        "jacketFrom": "#020000",
-        "jacketTo": "#a7a6a6"
-      },
-      {
-        "rank": 4,
-        "title": "Good Girl",
-        "artist": "Cloonee, Prospa & Tristan Henry",
-        "comment": "UK Dance3位を維持。HOUSEとの共通枠。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/good-girl/6785909845?i=6785909848&l=en-US",
-        "jacketFrom": "#36100e",
-        "jacketTo": "#d6af86"
-      },
-      {
-        "rank": 5,
         "title": "Fancy Footwork",
         "artist": "Chris Lorenzo & Chromeo",
-        "comment": "UK Dance16位→12位。Chris Lorenzo & Chromeo版。",
+        "comment": "12位から9位へ。Chris LorenzoとChromeoの共演版。",
         "status": "急上昇",
         "appleMusicUrl": "https://music.apple.com/jp/album/fancy-footwork/6811941081?i=6811941086&l=en-US",
         "jacketFrom": "#d2e5e9",
         "jacketTo": "#483c38"
       },
       {
-        "rank": 6,
-        "title": "On 2nite",
-        "artist": "Silva Bumpa",
-        "comment": "UK Dance5位。リミックスではなく原曲版。",
+        "rank": 2,
+        "title": "Not Over Yet",
+        "artist": "Grace",
+        "comment": "6位、4位と上がって今週は3位。90年代の曲を差し込むならここで。",
         "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/on-2nite/6772312874?i=6772312877&l=en-US",
-        "jacketFrom": "#f9f4f9",
-        "jacketTo": "#433a3d"
+        "appleMusicUrl": "https://music.apple.com/jp/album/not-over-yet/1356570228?i=1356570238&l=en-US",
+        "jacketFrom": "#e9d42e",
+        "jacketTo": "#2e2a0a"
       },
       {
-        "rank": 7,
+        "rank": 3,
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "comment": "首位を維持。Ultra Natéの歌声をフロアの軸に。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/movin-to-the-sun/6769069923?i=6769070199&l=en-US",
+        "jacketFrom": "#481f0c",
+        "jacketTo": "#ca9973"
+      },
+      {
+        "rank": 4,
+        "title": "Free Your Mind",
+        "artist": "Prospa, Sybil & Cloonee",
+        "comment": "2位を維持。「Good Girl」と続けてProspaの仕事を聴き比べたい。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/free-your-mind/1884730177?i=1884730735&l=en-US",
+        "jacketFrom": "#190202",
+        "jacketTo": "#c4c0c0"
+      },
+      {
+        "rank": 5,
+        "title": "Good Girl",
+        "artist": "Cloonee, Prospa & Tristan Henry",
+        "comment": "4位。Tristan Henryが参加したボーカル曲。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/good-girl/6785909845?i=6785909848&l=en-US",
+        "jacketFrom": "#36100e",
+        "jacketTo": "#d6af86"
+      },
+      {
+        "rank": 6,
         "title": "Talk To You (feat. 54 Ultra)",
         "artist": "ANOTR",
-        "comment": "UK Dance6位。ボーカルを交ぜる場面に。",
+        "comment": "6位から5位へ。歌を残しながらハウスに寄せる候補。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/talk-to-you-feat-54-ultra/1870514329?i=1870514330&l=en-US",
         "jacketFrom": "#fee45a",
         "jacketTo": "#443213"
       },
       {
-        "rank": 8,
-        "title": "We Found Love (feat. Calvin Harris)",
-        "artist": "Rihanna",
-        "comment": "UK Dance14位→11位。Rihannaの定番を再採用。",
-        "status": "NEW",
-        "appleMusicUrl": "https://music.apple.com/jp/album/%E3%82%A6%E3%82%A3%E3%83%BC-%E3%83%95%E3%82%A1%E3%82%A6%E3%83%B3%E3%83%89-%E3%83%A9%E3%83%B4-feat-%E3%82%AB%E3%83%AB%E3%83%B4%E3%82%A3%E3%83%B3-%E3%83%8F%E3%83%AA%E3%82%B9/1443065067?i=1443065080&l=en-US",
-        "jacketFrom": "#f5f4f3",
-        "jacketTo": "#373330"
+        "rank": 7,
+        "title": "On 2nite",
+        "artist": "Silva Bumpa",
+        "comment": "6位。Silva Bumpaの通常版を選択。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/on-2nite/6772312874?i=6772312877&l=en-US",
+        "jacketFrom": "#f9f4f9",
+        "jacketTo": "#433a3d"
       },
       {
-        "rank": 9,
+        "rank": 8,
         "title": "Dancing On My Own",
         "artist": "Robyn",
-        "comment": "UK Dance7位。歌えるクラブ定番を継続。",
+        "comment": "7位。サビを一緒に歌える時間を作るなら。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/dancing-on-my-own/1440486599?i=1440486824&l=en-US",
         "jacketFrom": "#edecec",
         "jacketTo": "#383838"
       },
       {
+        "rank": 9,
+        "title": "The Days",
+        "artist": "CHRYSTAL",
+        "comment": "13位から11位へ。CHRYSTALのオリジナルを選択。",
+        "status": "NEW",
+        "appleMusicUrl": "https://music.apple.com/jp/album/the-days/1771477802?i=1771477810&l=en-US",
+        "jacketFrom": "#a4bfd2",
+        "jacketTo": "#2c3239"
+      },
+      {
         "rank": 10,
         "title": "Blessings",
         "artist": "Calvin Harris & Clementine Douglas",
-        "comment": "UK Dance9位。Calvin HarrisとClementine Douglasの原曲。",
+        "comment": "13位。Clementine Douglasの声を主役にしたい場面に。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/blessings/1811333156?i=1811333176&l=en-US",
         "jacketFrom": "#f95a04",
@@ -108,29 +108,29 @@
     "hiphop": [
       {
         "rank": 1,
-        "title": "Currency",
-        "artist": "Skepta",
-        "comment": "UK Hip Hop／R&B初登場11位。Skeptaの今週の追加曲。",
-        "status": "NEW",
-        "appleMusicUrl": "https://music.apple.com/jp/album/currency/6817874931?i=6817875041&l=en-US",
-        "jacketFrom": "#ffffff",
-        "jacketTo": "#3d3d3d"
+        "title": "Shotta's.",
+        "artist": "Season 25",
+        "comment": "UK Hip Hop／R&B首位。前週の2位からもう一段上へ。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/shottas/6828537513?i=6828537514&l=en-US",
+        "jacketFrom": "#19191e",
+        "jacketTo": "#93b183"
       },
       {
         "rank": 2,
-        "title": "Broken Hearts (feat. Central Cee & Jorja Smith)",
-        "artist": "Skepta",
-        "comment": "UK Hip Hop／R&B初登場15位。Central CeeとJorja Smithが参加。",
-        "status": "NEW",
-        "appleMusicUrl": "https://music.apple.com/jp/album/broken-hearts-feat-central-cee-jorja-smith/6817874931?i=6817875057&l=en-US",
-        "jacketFrom": "#ffffff",
-        "jacketTo": "#3d3d3d"
+        "title": "IMPULSIVE",
+        "artist": "Thekidszn",
+        "comment": "20位から7位へ。Thekidszn単独の通常版でチェック。",
+        "status": "急上昇",
+        "appleMusicUrl": "https://music.apple.com/jp/album/impulsive/6820201965?i=6820201970&l=en-US",
+        "jacketFrom": "#484848",
+        "jacketTo": "#d4d4d4"
       },
       {
         "rank": 3,
         "title": "Raindance",
         "artist": "Dave & Tems",
-        "comment": "UK Hip Hop／R&Bで2位→首位。DaveとTemsの共演。",
+        "comment": "2位。DaveのラップからTemsの歌に移る流れを生かしたい。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/raindance/1847992481?i=1847992612&l=en-US",
         "jacketFrom": "#4e4128",
@@ -138,29 +138,29 @@
       },
       {
         "rank": 4,
-        "title": "Shotta's.",
-        "artist": "Season 25",
-        "comment": "UK Hip Hop／R&Bで5位→2位。Season 25を前へ。",
-        "status": "急上昇",
-        "appleMusicUrl": "https://music.apple.com/jp/album/shottas/6828537513?i=6828537514&l=en-US",
-        "jacketFrom": "#19191e",
-        "jacketTo": "#93b183"
-      },
-      {
-        "rank": 5,
         "title": "Victory Lap",
         "artist": "Fred again.., Skepta & PlaqueBoyMax",
-        "comment": "UK Hip Hop／R&B19位→7位。クラブ寄りの展開にも。",
-        "status": "急上昇",
+        "comment": "11位。Skeptaからクラブ曲に渡すときの候補。",
+        "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/victory-lap/1820265796?i=1820265798&l=en-US",
         "jacketFrom": "#010101",
         "jacketTo": "#adadad"
       },
       {
+        "rank": 5,
+        "title": "Hate It Or Love It (feat. 50 Cent)",
+        "artist": "The Game",
+        "comment": "22位から13位へ。2000年代のウェストコーストを挟む一曲。",
+        "status": "急上昇",
+        "appleMusicUrl": "https://music.apple.com/jp/album/hate-it-or-love-it-feat-50-cent/1445314574?i=1445314576&l=en-US",
+        "jacketFrom": "#decac9",
+        "jacketTo": "#332b2d"
+      },
+      {
         "rank": 6,
         "title": "Janice STFU",
         "artist": "Drake",
-        "comment": "UK Hip Hop／R&B8位へ。Drakeの継続枠。",
+        "comment": "9位。Drakeを現行のUKヒットと並べるなら。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/janice-stfu/6769649287?i=6769649576&l=en-US",
         "jacketFrom": "#000000",
@@ -168,71 +168,71 @@
       },
       {
         "rank": 7,
-        "title": "NOBLE",
-        "artist": "F3miii",
-        "comment": "UK Hip Hop／R&B20位→12位。通常版を選択。",
-        "status": "急上昇",
-        "appleMusicUrl": "https://music.apple.com/jp/album/noble/1878172174?i=1878172181&l=en-US",
-        "jacketFrom": "#12170f",
-        "jacketTo": "#bdc4c0"
-      },
-      {
-        "rank": 8,
-        "title": "IMPULSIVE",
-        "artist": "Thekidszn",
-        "comment": "Thekidsznの原曲を継続。リミックスと区別して採用。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/impulsive/6820201965?i=6820201970&l=en-US",
-        "jacketFrom": "#484848",
-        "jacketTo": "#d4d4d4"
-      },
-      {
-        "rank": 9,
         "title": "Cinderella (feat. Ty Dolla $ign)",
         "artist": "Mac Miller",
-        "comment": "Mac Millerの継続推薦。長めに聴かせる時間の候補。",
+        "comment": "18位から14位へ。長く聴かせる時間に。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/cinderella-feat-ty-dolla-%24ign/6802879203?i=6802879218&l=en-US",
         "jacketFrom": "#ac9399",
         "jacketTo": "#282122"
       },
       {
-        "rank": 10,
-        "title": "Hate It Or Love It (feat. 50 Cent)",
-        "artist": "The Game",
-        "comment": "2000年代のヒップホップを交ぜる場面に。",
+        "rank": 8,
+        "title": "No Role Modelz",
+        "artist": "J. Cole",
+        "comment": "28位から20位へ。J. Coleのスタジオ版を採用。",
+        "status": "NEW",
+        "appleMusicUrl": "https://music.apple.com/jp/album/no-role-modelz/1600766204?i=1600766436&l=en-US",
+        "jacketFrom": "#2d332c",
+        "jacketTo": "#b5b4b0"
+      },
+      {
+        "rank": 9,
+        "title": "Currency",
+        "artist": "Skepta",
+        "comment": "前週採用のSkepta単独曲。客演曲と聴き比べたい。",
         "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/hate-it-or-love-it-feat-50-cent/1445314574?i=1445314576&l=en-US",
-        "jacketFrom": "#decac9",
-        "jacketTo": "#332b2d"
+        "appleMusicUrl": "https://music.apple.com/jp/album/currency/6817874931?i=6817875041&l=en-US",
+        "jacketFrom": "#ffffff",
+        "jacketTo": "#3d3d3d"
+      },
+      {
+        "rank": 10,
+        "title": "Broken Hearts (feat. Central Cee & Jorja Smith)",
+        "artist": "Skepta",
+        "comment": "Jorja Smith参加。ラップからR&Bへ渡す候補。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/broken-hearts-feat-central-cee-jorja-smith/6817874931?i=6817875057&l=en-US",
+        "jacketFrom": "#ffffff",
+        "jacketTo": "#3d3d3d"
       }
     ],
     "rnb": [
       {
         "rank": 1,
+        "title": "Purple Rain",
+        "artist": "Prince & The Revolution",
+        "comment": "UK Hip Hop／R&Bで5位。セットの終盤に歌とギターをじっくり。",
+        "status": "NEW",
+        "appleMusicUrl": "https://music.apple.com/jp/album/purple-rain/1170674642?i=1170675034&l=en-US",
+        "jacketFrom": "#3a3838",
+        "jacketTo": "#d7d7d7"
+      },
+      {
+        "rank": 2,
         "title": "Material Lover",
         "artist": "SIENNA SPIRO",
-        "comment": "UK Hip Hop／R&B3位を維持。現行ボーカル曲の軸に。",
+        "comment": "3位を維持。今週も現行のボーカル曲の軸に。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/material-lover/1895776688?i=6764429256&l=en-US",
         "jacketFrom": "#ffffff",
         "jacketTo": "#5a3737"
       },
       {
-        "rank": 2,
-        "title": "Sure Thing",
-        "artist": "Miguel",
-        "comment": "UK Hip Hop／R&B9位→5位。Miguelを今週は前へ。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/sure-thing/439618070?i=439618071&l=en-US",
-        "jacketFrom": "#ffffff",
-        "jacketTo": "#3b3637"
-      },
-      {
         "rank": 3,
         "title": "No Scrubs",
         "artist": "TLC",
-        "comment": "UK Hip Hop／R&B4位。FanMail収録版。",
+        "comment": "4位。TLCのアルバム『FanMail』収録版。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/no-scrubs/309066782?i=309066884&l=en-US",
         "jacketFrom": "#373b39",
@@ -240,111 +240,111 @@
       },
       {
         "rank": 4,
-        "title": "Save Your Tears",
-        "artist": "The Weeknd",
-        "comment": "UK Hip Hop／R&B14位→9位。POPとの接点に。",
+        "title": "Sure Thing",
+        "artist": "Miguel",
+        "comment": "6位。ゆっくり歌を聴かせたい時間に。",
         "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/save-your-tears/1499378108?i=1499378613&l=en-US",
-        "jacketFrom": "#161211",
-        "jacketTo": "#99b29c"
+        "appleMusicUrl": "https://music.apple.com/jp/album/sure-thing/439618070?i=439618071&l=en-US",
+        "jacketFrom": "#ffffff",
+        "jacketTo": "#3b3637"
       },
       {
         "rank": 5,
-        "title": "Promiscuous (feat. Timbaland)",
-        "artist": "Nelly Furtado",
-        "comment": "UK Hip Hop／R&B12位→10位。2000年代の継続枠。",
+        "title": "Save Your Tears",
+        "artist": "The Weeknd",
+        "comment": "9位から8位へ。The Weeknd単独版。",
         "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/promiscuous-feat-timbaland/1442463545?i=1442463848&l=en-US",
-        "jacketFrom": "#e4f3fc",
-        "jacketTo": "#6c383b"
+        "appleMusicUrl": "https://music.apple.com/jp/album/save-your-tears/1505683624?i=1505683980&l=en-US",
+        "jacketFrom": "#621a04",
+        "jacketTo": "#d4ae80"
       },
       {
         "rank": 6,
+        "title": "Promiscuous (feat. Timbaland)",
+        "artist": "Nelly Furtado & Timbaland",
+        "comment": "10位。掛け合いを生かしてダンス寄りの流れに。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/promiscuous-feat-timbaland/1443915331?i=1443915473&l=en-US",
+        "jacketFrom": "#fdefd7",
+        "jacketTo": "#664754"
+      },
+      {
+        "rank": 7,
         "title": "Valerie (feat. Amy Winehouse) [Version Revisited]",
         "artist": "Mark Ronson",
-        "comment": "UK Hip Hop／R&B21位→13位。Version Revisitedを再採用。",
-        "status": "NEW",
+        "comment": "12位。Amy Winehouse参加のVersion Revisited。",
+        "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/valerie-feat-amy-winehouse-version-revisited/324705272?i=324705277&l=en-US",
         "jacketFrom": "#181619",
         "jacketTo": "#bdafb5"
       },
       {
-        "rank": 7,
-        "title": "petal",
-        "artist": "Ariana Grande",
-        "comment": "Ariana Grandeのスタジオ収録版を継続。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/petal/1895420989?i=6763656878&l=en-US",
-        "jacketFrom": "#181818",
-        "jacketTo": "#c7c7c7"
+        "rank": 8,
+        "title": "Don't Stop The Music",
+        "artist": "Rihanna",
+        "comment": "17位から15位へ。R&Bから四つ打ちに渡したいときに。",
+        "status": "NEW",
+        "appleMusicUrl": "https://music.apple.com/jp/album/dont-stop-the-music/1441154435?i=1441154439&l=en-US",
+        "jacketFrom": "#609a9e",
+        "jacketTo": "#1c2829"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "title": "Man I Need",
         "artist": "Olivia Dean",
-        "comment": "UK総合16位→12位。Olivia Deanのボーカル枠。",
+        "comment": "UK総合10位。Olivia Deanの歌をPOPとR&Bの接点に。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/man-i-need/1817609404?i=1817609509&l=en-US",
         "jacketFrom": "#bebebe",
         "jacketTo": "#313131"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "title": "Blinding Lights",
         "artist": "The Weeknd",
-        "comment": "The Weekndの継続推薦。POPへつなぐ候補。",
+        "comment": "同じThe Weekndでも、こちらは踊る時間に残したい一曲。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/blinding-lights/1505683705?i=1505683988&l=en-US",
         "jacketFrom": "#621a04",
         "jacketTo": "#d3c5c2"
-      },
-      {
-        "rank": 10,
-        "title": "Thriller",
-        "artist": "Michael Jackson",
-        "comment": "UK Hip Hop／R&B14位。季節イベント後の定番枠として。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/thriller/269572838?i=269573303&l=en-US",
-        "jacketFrom": "#0d0f11",
-        "jacketTo": "#c4c7b2"
       }
     ],
     "house": [
       {
         "rank": 1,
-        "title": "Say What?",
-        "artist": "ESSEL & SHERA",
-        "comment": "11/13配信。ESSEL & SHERAの今週の新着。",
+        "title": "Superdisco",
+        "artist": "Jude & Frank & Leyla Diamondi",
+        "comment": "11/20配信。ディスコを入口に今週のハウスを聴くならこの曲から。",
         "status": "NEW",
-        "appleMusicUrl": "https://music.apple.com/jp/album/say-what/6824055546?i=6824055547&l=en-US",
-        "jacketFrom": "#9b3436",
-        "jacketTo": "#8ac2be"
+        "appleMusicUrl": "https://music.apple.com/jp/album/superdisco/6827999689?i=6827999690&l=en-US",
+        "jacketFrom": "#dae440",
+        "jacketTo": "#40431a"
       },
       {
         "rank": 2,
-        "title": "Can't Take It (feat. Kathy Brown)",
-        "artist": "Jame Starck & Camden Cassa",
-        "comment": "Apple Musicでは10/30配信。Kathy Brown参加曲を新規採用。",
+        "title": "Feel The Power",
+        "artist": "IDEMI",
+        "comment": "11/20配信。IDEMIを今週のHOUSEに追加。",
         "status": "NEW",
-        "appleMusicUrl": "https://music.apple.com/jp/album/cant-take-it-feat-kathy-brown/6820225604?i=6820225605&l=en-US",
-        "jacketFrom": "#2f2f2f",
-        "jacketTo": "#adb1b1"
+        "appleMusicUrl": "https://music.apple.com/jp/album/feel-the-power/6828559654?i=6828559655&l=en-US",
+        "jacketFrom": "#161d26",
+        "jacketTo": "#b79f9a"
       },
       {
         "rank": 3,
-        "title": "Your Love (feat. Bluey Robinson)",
-        "artist": "Mike Risk",
-        "comment": "Apple Musicでは10/16配信。Mike Riskの追加推薦。",
+        "title": "Ready for It (feat. Crystal Waters) [Radio Edit]",
+        "artist": "Wh0 & Sam Frandisco",
+        "comment": "11/20配信。Crystal Waters参加のRadio Editを採用。",
         "status": "NEW",
-        "appleMusicUrl": "https://music.apple.com/jp/album/your-love-feat-bluey-robinson/6817856250?i=6817856251&l=en-US",
-        "jacketFrom": "#020202",
-        "jacketTo": "#c0c0c0"
+        "appleMusicUrl": "https://music.apple.com/jp/album/ready-for-it-feat-crystal-waters-radio-edit/6826177168?i=6826177468&l=en-US",
+        "jacketFrom": "#222327",
+        "jacketTo": "#aba490"
       },
       {
         "rank": 4,
         "title": "Feelings",
         "artist": "Junior Jack, Mark Knight & James Hurr",
-        "comment": "Junior Jack、Mark Knight、James Hurrの共演を継続。",
+        "comment": "Junior Jack、Mark Knight、James Hurrの共演。新着3曲に続けたい。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/feelings/6820161489?i=6820161491&l=en-US",
         "jacketFrom": "#8c5041",
@@ -354,7 +354,7 @@
         "rank": 5,
         "title": "The Boss",
         "artist": "Elvis Guetta & James Brown",
-        "comment": "11/6配信。Elvis Guetta & James Brownを今週も。",
+        "comment": "James Brown名義の共演曲。ファンクを交ぜたい時間に。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/the-boss/6828144195?i=6828144196&l=en-US",
         "jacketFrom": "#000000",
@@ -362,53 +362,53 @@
       },
       {
         "rank": 6,
-        "title": "So Fly (feat. Riton)",
-        "artist": "Ruze & Kid Enigma",
-        "comment": "11/6配信の前週採用曲。Riton参加版。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/so-fly-feat-riton/6824967799?i=6824967808&l=en-US",
-        "jacketFrom": "#4c15ff",
-        "jacketTo": "#d4c6ff"
-      },
-      {
-        "rank": 7,
-        "title": "Turn Me On",
-        "artist": "Haskell & Superchumbo",
-        "comment": "HaskellとSuperchumboの継続推薦。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/turn-me-on/6821057310?i=6821057312&l=en-US",
-        "jacketFrom": "#1d1d1d",
-        "jacketTo": "#b5b8a6"
-      },
-      {
-        "rank": 8,
-        "title": "Tell You Why",
-        "artist": "Mason Collective, VLAD & Route 94",
-        "comment": "Route 94参加曲を今週もチェック。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/tell-you-why/6817870385?i=6817870386&l=en-US",
-        "jacketFrom": "#2a2a2a",
-        "jacketTo": "#c5c6c6"
-      },
-      {
-        "rank": 9,
         "title": "Fancy Footwork",
         "artist": "Chris Lorenzo & Chromeo",
-        "comment": "UK Danceで12位へ。Chris Lorenzo & Chromeo版。",
-        "status": "SELECT",
+        "comment": "UK Danceでトップ10入り。Chromeoのファンク色をハウスにも。",
+        "status": "急上昇",
         "appleMusicUrl": "https://music.apple.com/jp/album/fancy-footwork/6811941081?i=6811941086&l=en-US",
         "jacketFrom": "#d2e5e9",
         "jacketTo": "#483c38"
       },
       {
-        "rank": 10,
-        "title": "Smoke 3 Tokes",
-        "artist": "O'Flynn",
-        "comment": "O'Flynnの継続枠。新規採用曲と並べる候補。",
+        "rank": 7,
+        "title": "Say What?",
+        "artist": "ESSEL & SHERA",
+        "comment": "11/13配信。ESSELとSHERAの前週採用曲。",
         "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/smoke-3-tokes/6822773463?i=6822773465&l=en-US",
-        "jacketFrom": "#debbcd",
-        "jacketTo": "#2c2529"
+        "appleMusicUrl": "https://music.apple.com/jp/album/say-what/6824055546?i=6824055547&l=en-US",
+        "jacketFrom": "#9b3436",
+        "jacketTo": "#8ac2be"
+      },
+      {
+        "rank": 8,
+        "title": "Can't Take It (feat. Kathy Brown)",
+        "artist": "Jame Starck & Camden Cassa",
+        "comment": "Kathy Brownの声を聴かせるボーカルハウス枠。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/cant-take-it-feat-kathy-brown/6820225604?i=6820225605&l=en-US",
+        "jacketFrom": "#2f2f2f",
+        "jacketTo": "#adb1b1"
+      },
+      {
+        "rank": 9,
+        "title": "Your Love (feat. Bluey Robinson)",
+        "artist": "Mike Risk",
+        "comment": "Bluey Robinson参加。歌のあるハウスを続ける候補。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/your-love-feat-bluey-robinson/6817856250?i=6817856251&l=en-US",
+        "jacketFrom": "#020202",
+        "jacketTo": "#c0c0c0"
+      },
+      {
+        "rank": 10,
+        "title": "So Fly (feat. Riton)",
+        "artist": "Ruze & Kid Enigma",
+        "comment": "Riton参加版。11月前半のおすすめをもう一度。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/so-fly-feat-riton/6824967799?i=6824967808&l=en-US",
+        "jacketFrom": "#4c15ff",
+        "jacketTo": "#d4c6ff"
       }
     ],
     "reggae": [
@@ -416,48 +416,48 @@
         "rank": 1,
         "title": "Like How Yuh Feel",
         "artist": "Aidonia",
-        "comment": "Jamaica Dancehallで2位→首位。Aidoniaを先頭に。",
-        "status": "急上昇",
+        "comment": "ジャマイカDancehall首位を維持。Aidoniaを今週も先頭に。",
+        "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/like-how-yuh-feel/6771851095?i=6771851096&l=en-US",
         "jacketFrom": "#6d0c29",
         "jacketTo": "#d18c74"
       },
       {
         "rank": 2,
-        "title": "Honor Roll",
-        "artist": "Masicka & Kraff Gad",
-        "comment": "Jamaica Dancehall2位。首位経験曲を継続。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/honor-roll/6801300179?i=6801300192&l=en-US",
-        "jacketFrom": "#0b0b0b",
-        "jacketTo": "#c5a693"
-      },
-      {
-        "rank": 3,
         "title": "No Days Off",
         "artist": "Jamarii, 450 & Weekday",
-        "comment": "Jamaica Dancehall3位を維持。Jamariiと450の共演。",
+        "comment": "3位から2位へ。「Like How Yuh Feel」に続けて今週の上位を。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/no-days-off/6788142357?i=6788142358&l=en-US",
         "jacketFrom": "#040914",
         "jacketTo": "#739cc8"
       },
       {
-        "rank": 4,
+        "rank": 3,
         "title": "Fi the Streets",
         "artist": "Chronic Law",
-        "comment": "Jamaica Dancehall7位→4位。Chronic Lawが上昇。",
-        "status": "急上昇",
+        "comment": "4位から3位へ。Chronic Lawがトップ3入り。",
+        "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/fi-the-streets/6810301619?i=6810301620&l=en-US",
         "jacketFrom": "#564a41",
         "jacketTo": "#d4c5bf"
       },
       {
+        "rank": 4,
+        "title": "Honor Roll",
+        "artist": "Masicka & Kraff Gad",
+        "comment": "4位。首位経験曲からMasickaの別曲へつなぐ候補。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/honor-roll/6801300179?i=6801300192&l=en-US",
+        "jacketFrom": "#0b0b0b",
+        "jacketTo": "#c5a693"
+      },
+      {
         "rank": 5,
         "title": "Time Capsule",
         "artist": "Valiant",
-        "comment": "Jamaica Dancehall10位→7位。Valiantを前へ。",
-        "status": "SELECT",
+        "comment": "7位から5位へ。Valiantがトップ5入り。",
+        "status": "急上昇",
         "appleMusicUrl": "https://music.apple.com/jp/album/time-capsule/6810348497?i=6810348500&l=en-US",
         "jacketFrom": "#030303",
         "jacketTo": "#9da8ab"
@@ -466,7 +466,7 @@
         "rank": 6,
         "title": "Tears",
         "artist": "Jada Kingdom & Shaneil Muir",
-        "comment": "Jamaica Dancehall8位。Jada KingdomとShaneil Muirの共演。",
+        "comment": "8位から6位へ。Jada KingdomとShaneil Muirの共演。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/tears/6796745410?i=6796745411&l=en-US",
         "jacketFrom": "#191218",
@@ -476,8 +476,8 @@
         "rank": 7,
         "title": "Vulnerability",
         "artist": "Shenseea",
-        "comment": "Jamaica Dancehall13位→9位。Shenseeaを追加。",
-        "status": "NEW",
+        "comment": "8位。Shenseeaを前週に続いてチェック。",
+        "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/vulnerability/6813663702?i=6813663703&l=en-US",
         "jacketFrom": "#d1d3e1",
         "jacketTo": "#4a4549"
@@ -486,7 +486,7 @@
         "rank": 8,
         "title": "Man Fi Be Man",
         "artist": "Shaneil Muir",
-        "comment": "Jamaica Dancehall5位。Shaneil Muirのソロ枠。",
+        "comment": "9位。「Tears」と並べてShaneil Muirのソロも。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/man-fi-be-man/6791193141?i=6791193143&l=en-US",
         "jacketFrom": "#1d1b16",
@@ -496,7 +496,7 @@
         "rank": 9,
         "title": "16",
         "artist": "SQUASH & Masicka",
-        "comment": "Jamaica Dancehall6位。SQUASHとMasickaを継続。",
+        "comment": "10位。SQUASHとMasickaの共演を残す。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/16/6792045014?i=6792045274&l=en-US",
         "jacketFrom": "#100504",
@@ -504,101 +504,101 @@
       },
       {
         "rank": 10,
-        "title": "How Often",
-        "artist": "Feloni19 & Cash Code",
-        "comment": "Jamaica Dancehall11位。Feloni19の継続推薦。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/how-often/1883150576?i=1883150586&l=en-US",
-        "jacketFrom": "#241f17",
-        "jacketTo": "#ada570"
+        "title": "Shakazulu",
+        "artist": "Masicka",
+        "comment": "11位。共演曲に続いてMasickaの単独曲を追加。",
+        "status": "NEW",
+        "appleMusicUrl": "https://music.apple.com/jp/album/shakazulu/6801300179?i=6801300185&l=en-US",
+        "jacketFrom": "#0b0b0b",
+        "jacketTo": "#c5a693"
       }
     ],
     "pop": [
       {
         "rank": 1,
+        "title": "Flower In A Hurricane",
+        "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+        "comment": "UK総合32位から9位へ。Justice、SZAらの共演を追加。",
+        "status": "NEW",
+        "appleMusicUrl": "https://music.apple.com/jp/album/flower-in-a-hurricane/6812476961?i=6812477273&l=en-US",
+        "jacketFrom": "#7e8db8",
+        "jacketTo": "#28273a"
+      },
+      {
+        "rank": 2,
         "title": "Babydoll",
         "artist": "Jamie Miller",
-        "comment": "UK総合首位を維持。今週もPOPの軸に。",
+        "comment": "UK総合首位を維持。Jamie Millerの歌で始めたい時間に。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/babydoll/6794168372?i=6794168373&l=en-US",
         "jacketFrom": "#8f939f",
         "jacketTo": "#27292d"
       },
       {
-        "rank": 2,
+        "rank": 3,
         "title": "Stop The Wedding!",
         "artist": "Ashe",
-        "comment": "UK総合3位→2位。Asheがさらに上昇。",
+        "comment": "2位を維持。Asheの継続推薦。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/stop-the-wedding/6795697684?i=6795697687&l=en-US",
         "jacketFrom": "#52537a",
         "jacketTo": "#a9b0de"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "title": "My Body Isn't Ready",
         "artist": "sombr",
-        "comment": "UK総合9位→5位。sombrを前へ。",
-        "status": "急上昇",
+        "comment": "5位から3位へ。sombrがトップ3入り。",
+        "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/my-body-isnt-ready/6781074078?i=6781074080&l=en-US",
         "jacketFrom": "#d5dacf",
         "jacketTo": "#403e39"
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "title": "Last Christmas (Single Version)",
+        "artist": "Wham!",
+        "comment": "22位から12位へ。季節曲はWham!のシングル版を選択。",
+        "status": "NEW",
+        "appleMusicUrl": "https://music.apple.com/jp/album/last-christmas-single-version/202117886?i=202117984&l=en-US",
+        "jacketFrom": "#383a36",
+        "jacketTo": "#bfc0bc"
+      },
+      {
+        "rank": 6,
         "title": "Housewife",
         "artist": "Tate McRae",
-        "comment": "UK総合3位。Tate McRaeの継続枠。",
+        "comment": "4位。Tate McRaeを今週もチェック。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/housewife/6822497770?i=6822497774&l=en-US",
         "jacketFrom": "#19180e",
         "jacketTo": "#b49075"
       },
       {
-        "rank": 5,
+        "rank": 7,
         "title": "Great Expectation",
         "artist": "SIENNA SPIRO",
-        "comment": "UK総合4位を維持。SIENNA SPIROを今週も。",
+        "comment": "5位。「Material Lover」と別の表情を聴きたいときに。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/great-expectation/6769552402?i=6769552411&l=en-US",
         "jacketFrom": "#f58a54",
         "jacketTo": "#361f15"
       },
       {
-        "rank": 6,
-        "title": "take me home (4 christmas)",
-        "artist": "Olivia Rodrigo",
-        "comment": "UK総合初登場8位。Olivia Rodrigoの季節曲を追加。",
-        "status": "NEW",
-        "appleMusicUrl": "https://music.apple.com/jp/album/take-me-home-4-christmas/6829976175?i=6829976181&l=en-US",
-        "jacketFrom": "#1c3651",
-        "jacketTo": "#c6c8d0"
-      },
-      {
-        "rank": 7,
+        "rank": 8,
         "title": "Choosin' Texas",
         "artist": "Ella Langley",
-        "comment": "UK総合6位。カントリーを交ぜたい場面に。",
+        "comment": "6位。カントリーを交ぜるならこの曲。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/choosin-texas/1844932149?i=1844932150&l=en-US",
         "jacketFrom": "#284c8e",
         "jacketTo": "#c2c9d7"
       },
       {
-        "rank": 8,
-        "title": "expectations",
-        "artist": "Olivia Rodrigo & Chappell Roan",
-        "comment": "UK総合7位。Chappell Roan参加版。",
-        "status": "SELECT",
-        "appleMusicUrl": "https://music.apple.com/jp/album/expectations/6822390423?i=6822390426&l=en-US",
-        "jacketFrom": "#5d4205",
-        "jacketTo": "#d1c9bb"
-      },
-      {
         "rank": 9,
         "title": "Nicole Kidman",
         "artist": "ADÉLA",
-        "comment": "UK総合9位。ADÉLAの継続枠。",
+        "comment": "9位から7位へ。ADÉLAが上昇。",
         "status": "SELECT",
         "appleMusicUrl": "https://music.apple.com/jp/album/nicole-kidman/6792883860?i=6792884088&l=en-US",
         "jacketFrom": "#f3f3f1",
@@ -606,53 +606,53 @@
       },
       {
         "rank": 10,
-        "title": "Orbiter",
-        "artist": "Noah Kahan",
-        "comment": "UK総合26位→13位。Noah Kahanを追加。",
-        "status": "NEW",
-        "appleMusicUrl": "https://music.apple.com/jp/album/orbiter/1894997820?i=6762757958&l=en-US",
-        "jacketFrom": "#3c2a13",
-        "jacketTo": "#cfa15c"
+        "title": "take me home (4 christmas)",
+        "artist": "Olivia Rodrigo",
+        "comment": "24位。Wham!と年代の違うクリスマス曲を並べる候補。",
+        "status": "SELECT",
+        "appleMusicUrl": "https://music.apple.com/jp/album/take-me-home-4-christmas/6829976175?i=6829976181&l=en-US",
+        "jacketFrom": "#1c3651",
+        "jacketTo": "#c6c8d0"
       }
     ]
   },
   "djSelect20": [
     {
       "rank": 1,
-      "title": "Say What?",
-      "artist": "ESSEL & SHERA",
-      "comment": "11/13配信。ESSEL & SHERAの今週の新着。",
+      "title": "Superdisco",
+      "artist": "Jude & Frank & Leyla Diamondi",
+      "comment": "11/20配信。ディスコを入口に今週のハウスを聴くならこの曲から。",
       "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/say-what/6824055546?i=6824055547&l=en-US",
-      "jacketFrom": "#9b3436",
-      "jacketTo": "#8ac2be"
+      "appleMusicUrl": "https://music.apple.com/jp/album/superdisco/6827999689?i=6827999690&l=en-US",
+      "jacketFrom": "#dae440",
+      "jacketTo": "#40431a"
     },
     {
       "rank": 2,
-      "title": "Can't Take It (feat. Kathy Brown)",
-      "artist": "Jame Starck & Camden Cassa",
-      "comment": "Apple Musicでは10/30配信。Kathy Brown参加曲を新規採用。",
+      "title": "Feel The Power",
+      "artist": "IDEMI",
+      "comment": "11/20配信。IDEMIを今週のHOUSEに追加。",
       "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/cant-take-it-feat-kathy-brown/6820225604?i=6820225605&l=en-US",
-      "jacketFrom": "#2f2f2f",
-      "jacketTo": "#adb1b1"
+      "appleMusicUrl": "https://music.apple.com/jp/album/feel-the-power/6828559654?i=6828559655&l=en-US",
+      "jacketFrom": "#161d26",
+      "jacketTo": "#b79f9a"
     },
     {
       "rank": 3,
-      "title": "Your Love (feat. Bluey Robinson)",
-      "artist": "Mike Risk",
-      "comment": "Apple Musicでは10/16配信。Mike Riskの追加推薦。",
+      "title": "Ready for It (feat. Crystal Waters) [Radio Edit]",
+      "artist": "Wh0 & Sam Frandisco",
+      "comment": "11/20配信。Crystal Waters参加のRadio Editを採用。",
       "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/your-love-feat-bluey-robinson/6817856250?i=6817856251&l=en-US",
-      "jacketFrom": "#020202",
-      "jacketTo": "#c0c0c0"
+      "appleMusicUrl": "https://music.apple.com/jp/album/ready-for-it-feat-crystal-waters-radio-edit/6826177168?i=6826177468&l=en-US",
+      "jacketFrom": "#222327",
+      "jacketTo": "#aba490"
     },
     {
       "rank": 4,
       "title": "Fancy Footwork",
       "artist": "Chris Lorenzo & Chromeo",
-      "comment": "UK Dance16位→12位。Chris Lorenzo & Chromeo版。",
-      "status": "NEW",
+      "comment": "12位から9位へ。Chris LorenzoとChromeoの共演版。",
+      "status": "急上昇",
       "appleMusicUrl": "https://music.apple.com/jp/album/fancy-footwork/6811941081?i=6811941086&l=en-US",
       "jacketFrom": "#d2e5e9",
       "jacketTo": "#483c38"
@@ -661,7 +661,7 @@
       "rank": 5,
       "title": "Not Over Yet",
       "artist": "Grace",
-      "comment": "UK Danceで6位→4位。90年代のクラブ曲を今週も。",
+      "comment": "6位、4位と上がって今週は3位。90年代の曲を差し込むならここで。",
       "status": "SELECT",
       "appleMusicUrl": "https://music.apple.com/jp/album/not-over-yet/1356570228?i=1356570238&l=en-US",
       "jacketFrom": "#e9d42e",
@@ -669,185 +669,185 @@
     },
     {
       "rank": 6,
-      "title": "Currency",
-      "artist": "Skepta",
-      "comment": "UK Hip Hop／R&B初登場11位。Skeptaの今週の追加曲。",
+      "title": "The Days",
+      "artist": "CHRYSTAL",
+      "comment": "13位から11位へ。CHRYSTALのオリジナルを選択。",
       "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/currency/6817874931?i=6817875041&l=en-US",
-      "jacketFrom": "#ffffff",
-      "jacketTo": "#3d3d3d"
+      "appleMusicUrl": "https://music.apple.com/jp/album/the-days/1771477802?i=1771477810&l=en-US",
+      "jacketFrom": "#a4bfd2",
+      "jacketTo": "#2c3239"
     },
     {
       "rank": 7,
-      "title": "Broken Hearts (feat. Central Cee & Jorja Smith)",
-      "artist": "Skepta",
-      "comment": "UK Hip Hop／R&B初登場15位。Central CeeとJorja Smithが参加。",
+      "title": "Flower In A Hurricane",
+      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+      "comment": "UK総合32位から9位へ。Justice、SZAらの共演を追加。",
       "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/broken-hearts-feat-central-cee-jorja-smith/6817874931?i=6817875057&l=en-US",
-      "jacketFrom": "#ffffff",
-      "jacketTo": "#3d3d3d"
+      "appleMusicUrl": "https://music.apple.com/jp/album/flower-in-a-hurricane/6812476961?i=6812477273&l=en-US",
+      "jacketFrom": "#7e8db8",
+      "jacketTo": "#28273a"
     },
     {
       "rank": 8,
-      "title": "Raindance",
-      "artist": "Dave & Tems",
-      "comment": "UK Hip Hop／R&Bで2位→首位。DaveとTemsの共演。",
-      "status": "SELECT",
-      "appleMusicUrl": "https://music.apple.com/jp/album/raindance/1847992481?i=1847992612&l=en-US",
-      "jacketFrom": "#4e4128",
-      "jacketTo": "#dbd7a9"
-    },
-    {
-      "rank": 9,
       "title": "Shotta's.",
       "artist": "Season 25",
-      "comment": "UK Hip Hop／R&Bで5位→2位。Season 25を前へ。",
-      "status": "NEW",
+      "comment": "UK Hip Hop／R&B首位。前週の2位からもう一段上へ。",
+      "status": "SELECT",
       "appleMusicUrl": "https://music.apple.com/jp/album/shottas/6828537513?i=6828537514&l=en-US",
       "jacketFrom": "#19191e",
       "jacketTo": "#93b183"
     },
     {
+      "rank": 9,
+      "title": "IMPULSIVE",
+      "artist": "Thekidszn",
+      "comment": "20位から7位へ。Thekidszn単独の通常版でチェック。",
+      "status": "NEW",
+      "appleMusicUrl": "https://music.apple.com/jp/album/impulsive/6820201965?i=6820201970&l=en-US",
+      "jacketFrom": "#484848",
+      "jacketTo": "#d4d4d4"
+    },
+    {
       "rank": 10,
-      "title": "Victory Lap",
-      "artist": "Fred again.., Skepta & PlaqueBoyMax",
-      "comment": "UK Hip Hop／R&B19位→7位。クラブ寄りの展開にも。",
-      "status": "急上昇",
-      "appleMusicUrl": "https://music.apple.com/jp/album/victory-lap/1820265796?i=1820265798&l=en-US",
-      "jacketFrom": "#010101",
-      "jacketTo": "#adadad"
+      "title": "Hate It Or Love It (feat. 50 Cent)",
+      "artist": "The Game",
+      "comment": "22位から13位へ。2000年代のウェストコーストを挟む一曲。",
+      "status": "NEW",
+      "appleMusicUrl": "https://music.apple.com/jp/album/hate-it-or-love-it-feat-50-cent/1445314574?i=1445314576&l=en-US",
+      "jacketFrom": "#decac9",
+      "jacketTo": "#332b2d"
     },
     {
       "rank": 11,
-      "title": "Material Lover",
-      "artist": "SIENNA SPIRO",
-      "comment": "UK Hip Hop／R&B3位を維持。現行ボーカル曲の軸に。",
-      "status": "SELECT",
-      "appleMusicUrl": "https://music.apple.com/jp/album/material-lover/1895776688?i=6764429256&l=en-US",
-      "jacketFrom": "#ffffff",
-      "jacketTo": "#5a3737"
+      "title": "No Role Modelz",
+      "artist": "J. Cole",
+      "comment": "28位から20位へ。J. Coleのスタジオ版を採用。",
+      "status": "NEW",
+      "appleMusicUrl": "https://music.apple.com/jp/album/no-role-modelz/1600766204?i=1600766436&l=en-US",
+      "jacketFrom": "#2d332c",
+      "jacketTo": "#b5b4b0"
     },
     {
       "rank": 12,
-      "title": "Sure Thing",
-      "artist": "Miguel",
-      "comment": "UK Hip Hop／R&B9位→5位。Miguelを今週は前へ。",
+      "title": "Purple Rain",
+      "artist": "Prince & The Revolution",
+      "comment": "UK Hip Hop／R&Bで5位。セットの終盤に歌とギターをじっくり。",
       "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/sure-thing/439618070?i=439618071&l=en-US",
-      "jacketFrom": "#ffffff",
-      "jacketTo": "#3b3637"
+      "appleMusicUrl": "https://music.apple.com/jp/album/purple-rain/1170674642?i=1170675034&l=en-US",
+      "jacketFrom": "#3a3838",
+      "jacketTo": "#d7d7d7"
     },
     {
       "rank": 13,
       "title": "Valerie (feat. Amy Winehouse) [Version Revisited]",
       "artist": "Mark Ronson",
-      "comment": "UK Hip Hop／R&B21位→13位。Version Revisitedを再採用。",
-      "status": "NEW",
+      "comment": "12位。Amy Winehouse参加のVersion Revisited。",
+      "status": "SELECT",
       "appleMusicUrl": "https://music.apple.com/jp/album/valerie-feat-amy-winehouse-version-revisited/324705272?i=324705277&l=en-US",
       "jacketFrom": "#181619",
       "jacketTo": "#bdafb5"
     },
     {
       "rank": 14,
-      "title": "Babydoll",
-      "artist": "Jamie Miller",
-      "comment": "UK総合首位を維持。今週もPOPの軸に。",
-      "status": "SELECT",
-      "appleMusicUrl": "https://music.apple.com/jp/album/babydoll/6794168372?i=6794168373&l=en-US",
-      "jacketFrom": "#8f939f",
-      "jacketTo": "#27292d"
-    },
-    {
-      "rank": 15,
-      "title": "Stop The Wedding!",
-      "artist": "Ashe",
-      "comment": "UK総合3位→2位。Asheがさらに上昇。",
-      "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/stop-the-wedding/6795697684?i=6795697687&l=en-US",
-      "jacketFrom": "#52537a",
-      "jacketTo": "#a9b0de"
-    },
-    {
-      "rank": 16,
       "title": "My Body Isn't Ready",
       "artist": "sombr",
-      "comment": "UK総合9位→5位。sombrを前へ。",
-      "status": "NEW",
+      "comment": "5位から3位へ。sombrがトップ3入り。",
+      "status": "SELECT",
       "appleMusicUrl": "https://music.apple.com/jp/album/my-body-isnt-ready/6781074078?i=6781074080&l=en-US",
       "jacketFrom": "#d5dacf",
       "jacketTo": "#403e39"
     },
     {
-      "rank": 17,
+      "rank": 15,
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "comment": "22位から12位へ。季節曲はWham!のシングル版を選択。",
+      "status": "NEW",
+      "appleMusicUrl": "https://music.apple.com/jp/album/last-christmas-single-version/202117886?i=202117984&l=en-US",
+      "jacketFrom": "#383a36",
+      "jacketTo": "#bfc0bc"
+    },
+    {
+      "rank": 16,
       "title": "take me home (4 christmas)",
       "artist": "Olivia Rodrigo",
-      "comment": "UK総合初登場8位。Olivia Rodrigoの季節曲を追加。",
-      "status": "NEW",
+      "comment": "24位。Wham!と年代の違うクリスマス曲を並べる候補。",
+      "status": "SELECT",
       "appleMusicUrl": "https://music.apple.com/jp/album/take-me-home-4-christmas/6829976175?i=6829976181&l=en-US",
       "jacketFrom": "#1c3651",
       "jacketTo": "#c6c8d0"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "title": "Like How Yuh Feel",
       "artist": "Aidonia",
-      "comment": "Jamaica Dancehallで2位→首位。Aidoniaを先頭に。",
-      "status": "急上昇",
+      "comment": "ジャマイカDancehall首位を維持。Aidoniaを今週も先頭に。",
+      "status": "SELECT",
       "appleMusicUrl": "https://music.apple.com/jp/album/like-how-yuh-feel/6771851095?i=6771851096&l=en-US",
       "jacketFrom": "#6d0c29",
       "jacketTo": "#d18c74"
     },
     {
-      "rank": 19,
-      "title": "Fi the Streets",
-      "artist": "Chronic Law",
-      "comment": "Jamaica Dancehall7位→4位。Chronic Lawが上昇。",
+      "rank": 18,
+      "title": "No Days Off",
+      "artist": "Jamarii, 450 & Weekday",
+      "comment": "3位から2位へ。「Like How Yuh Feel」に続けて今週の上位を。",
       "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/fi-the-streets/6810301619?i=6810301620&l=en-US",
-      "jacketFrom": "#564a41",
-      "jacketTo": "#d4c5bf"
+      "appleMusicUrl": "https://music.apple.com/jp/album/no-days-off/6788142357?i=6788142358&l=en-US",
+      "jacketFrom": "#040914",
+      "jacketTo": "#739cc8"
+    },
+    {
+      "rank": 19,
+      "title": "Time Capsule",
+      "artist": "Valiant",
+      "comment": "7位から5位へ。Valiantがトップ5入り。",
+      "status": "NEW",
+      "appleMusicUrl": "https://music.apple.com/jp/album/time-capsule/6810348497?i=6810348500&l=en-US",
+      "jacketFrom": "#030303",
+      "jacketTo": "#9da8ab"
     },
     {
       "rank": 20,
-      "title": "Vulnerability",
-      "artist": "Shenseea",
-      "comment": "Jamaica Dancehall13位→9位。Shenseeaを追加。",
+      "title": "Shakazulu",
+      "artist": "Masicka",
+      "comment": "11位。共演曲に続いてMasickaの単独曲を追加。",
       "status": "NEW",
-      "appleMusicUrl": "https://music.apple.com/jp/album/vulnerability/6813663702?i=6813663703&l=en-US",
-      "jacketFrom": "#d1d3e1",
-      "jacketTo": "#4a4549"
+      "appleMusicUrl": "https://music.apple.com/jp/album/shakazulu/6801300179?i=6801300185&l=en-US",
+      "jacketFrom": "#0b0b0b",
+      "jacketTo": "#c5a693"
     }
   ],
   "sources": [
     {
       "title": "Official Singles Chart",
-      "period": "2026-11-13/2026-11-19",
-      "url": "https://www.officialcharts.com/charts/singles-chart/20261113/7501/"
+      "period": "2026-11-20/2026-11-26",
+      "url": "https://www.officialcharts.com/charts/singles-chart/20261120/7501/"
     },
     {
       "title": "Official Dance Singles Chart",
-      "period": "2026-11-13/2026-11-19",
-      "url": "https://www.officialcharts.com/charts/dance-singles-chart/20261113/104/"
+      "period": "2026-11-20/2026-11-26",
+      "url": "https://www.officialcharts.com/charts/dance-singles-chart/20261120/104/"
     },
     {
       "title": "Official Hip Hop and R&B Singles Chart",
-      "period": "2026-11-13/2026-11-19",
-      "url": "https://www.officialcharts.com/charts/official-hip-hop-and-r-and-b-singles-chart/20261113/114/"
+      "period": "2026-11-20/2026-11-26",
+      "url": "https://www.officialcharts.com/charts/official-hip-hop-and-r-and-b-singles-chart/20261120/114/"
     },
     {
       "title": "Jamaica's Dancehall Chart — Richie B / Reggae Vibes",
-      "period": "2026-11-13/2026-11-19",
-      "url": "https://www.reggae-vibes.com/charts/2026/11/jamaicas-dancehall-chart-top-25-singles-nov-13-19-2026/"
+      "period": "2026-11-20/2026-11-26",
+      "url": "https://www.reggae-vibes.com/charts/2026/11/jamaicas-dancehall-chart-top-25-singles-nov-20-26-2026/"
     },
     {
       "title": "PlayedNext — New House releases DJs are playing",
       "url": "https://playednext.com/sorties/house",
-      "checkedAt": "2026-11-20"
+      "checkedAt": "2026-11-27"
     },
     {
       "title": "Apple Music JP Catalog",
-      "checkedAt": "2026-11-20",
-      "note": "全採用曲の曲名・アーティスト・配信版・URLを照合。配信日は日本ストアを優先。HOUSE掲載順は独自推薦。"
+      "checkedAt": "2026-11-27",
+      "note": "採用曲の日本ストア配信版を照合。HOUSEの新規3曲は11/20配信。"
     }
   ]
 }
